@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+<title>EasyPDFPlay</title>
+<defs><linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101932"/><stop offset="1" stop-color="#282152"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="#667ccf" opacity=".38"/></pattern></defs>
+<style>@media(prefers-reduced-motion:no-preference){.page{animation:float 4s ease-in-out infinite}.trail{animation:travel 5s linear infinite}@keyframes float{50%{transform:translateY(-9px)}}@keyframes travel{to{stroke-dashoffset:-96}}}</style>
+<rect width="900" height="210" rx="22" fill="url(#bg)"/><rect x="430" width="450" height="210" fill="url(#grid)"/>
+<text x="44" y="95" font-family="Arial,sans-serif" font-size="63" font-weight="700" fill="#fff">Easy<tspan fill="#5ff4d1">PDF</tspan>Play</text>
+<text x="48" y="151" font-family="Arial,sans-serif" font-size="31" fill="#bad5ff">Everyday PDF tools</text>
+<path class="trail" d="M470 105H866" stroke="#77e9ff" stroke-width="4" stroke-dasharray="8 16"/>
+<g transform="translate(670 108)"><rect x="-52" y="-67" width="104" height="134" rx="11" fill="#a795fa" transform="translate(-49 6) rotate(-17)"/><rect x="-52" y="-67" width="104" height="134" rx="11" fill="#5ff4d1" transform="translate(49 6) rotate(17)"/>
+<g class="page"><path fill="#f3f8ff" d="M-56 -74H22L56 -40V70H-56Z"/><path fill="#aac7fa" d="M22 -74V-40H56Z"/><path d="M-32 -36H3M-32 -16H29" stroke="#435a9d" stroke-width="8" stroke-linecap="round"/><rect x="-66" y="4" width="105" height="47" rx="7" fill="#be2355"/><text x="-51" y="39" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#fff">PDF</text></g></g></svg>

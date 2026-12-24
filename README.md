@@ -1,42 +1,170 @@
-[![GitHub Banner](https://user-images.githubusercontent.com/58959408/232639433-cb0aea21-66f0-4508-a771-85e2089c5a87.gif)](https://github.com/Noman050/Noman050)
+[![Noman Ali — GitHub banner](assets/banner.gif)](https://github.com/Noman050/Noman050)
 
-<h1 align="center">Hi there, I'm Noman Ali 👋</h1>
+<h1 align="center">Hi, I'm Noman&nbsp;Ali&nbsp;👋</h1>
+<p align="center">
+  <strong>Software Engineer · App Developer<br>Cybersecurity Analyst</strong><br>
+  🇮🇹 Pursuing an MSc in Cybersecurity Engineering at <a href="https://www.polito.it/">Politecnico di Torino</a>
+</p>
 
-## Software Engineer | App Developer | Cybersecurity Analyst
+<p align="center">
+  <a href="https://nomisportfolio.space/"><img width="79" alt="Portfolio" src="assets/badge-01.svg"></a>
+  <a href="https://www.linkedin.com/in/n4noman/"><img width="72" alt="LinkedIn" src="assets/badge-02.svg"></a>
+  <a href="https://github.com/Noman050/myCertifications"><img width="109" alt="Certifications" src="assets/badge-03.svg"></a>
+</p>
 
-Welcome to my GitHub profile! I'm a Software Engineer with experience in various technologies. I'm passionate about creating beautiful and efficient applications. Below you'll find some of my highlighted projects and complete description of my skills.
+<p align="center">
+  <a href="#current">Current project</a> · <a href="#work">Featured projects</a> · <a href="#stack">Tech stack</a> · <a href="#activity">GitHub stats</a> · <a href="#connect">Socials</a>
+</p>
 
-## Current Project
-### [abufarsooshamotors.com](https://abufarsooshamotors.com/index.html) 
-At AFCW, we bring over 10 years of professional experience in automotive care, offering top-tier services to ensure your vehicle performs at its best. Our dedicated team of experts is committed to providing reliable, efficient, and quality solutions tailored to your needs. From diagnostics to repairs, we’ve got you covered.
-## Featured Projects
-### Flutter Project
-- [Budget Brews & Bites](https://github.com/Noman050/BudgetBrews_n_Bites) - Recipe Discovery: Explore a wide array of mouthwatering recipes from various cuisines as well as Expense Tracking: Keep tabs on your weekly spending and budget effectively.
-### Python/Django Project
-- [Courses Web App](https://github.com/Noman050/Courses_information_App) - Courses App in Django where users can add, search, and edit courses.
-### JavaScript/HTML/CSS Project
-- [To Do List](https://github.com/Noman050/Stikey_Notes) - The user can add a list of his/her to-do lists the data of the user will be saved in the browser's local storage.
+## 👨‍💻 About me
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/im.nomi.rana/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/n4nomi_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/n4noman/) 
+Welcome to my GitHub! I build mobile apps with **Flutter** and web applications with **Django**. I care about how an app feels to use, how efficiently it runs, and what happens when someone tries to misuse it.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Noman050&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Noman050&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Noman050&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Android is where my interests meet. As a developer, I build apps for people to use every day. In my cybersecurity research, I study how machine learning can tell malicious apps apart from legitimate ones.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Noman050&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<a id="current"></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## ⚡ Current project
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Noman050&limit=3&theme=dark&combine_all_yearly_contributions=true)
+[![EasyPDFPlay · PDF tools](assets/pdf.svg)](https://easypdfplay.com/)
+
+I'm building a toolkit for the moments when a document is almost ready to send. You can combine scans into one PDF, extract just the pages you need, or shrink a file to fit an upload limit. You can also edit and convert documents in the same place.
+
+My focus is making each task fast, reliable and easy to finish, from choosing a file to downloading the result.
+
+`MERGE`   `SPLIT`   `COMPRESS`   `CONVERT`   `EDIT`
+
+[**Try EasyPDFPlay.com →**](https://easypdfplay.com/)
+
+<a id="work"></a>
+
+## 🚀 Featured projects
+
+### 🛡️ [Android Malware Detection](https://github.com/Noman050/android-malware-detection-ml)
+
+**How much does the training data influence a malware detector’s accuracy?** I compared classification algorithms and studied how feature engineering and the balance between malicious and legitimate samples affected detection accuracy.
+
+`Android security` `Machine learning` `Classification`
+
+### 🏦 [DBSCoinnectify](https://github.com/Noman050/DBSCoinnectifyRepo)
+
+I built a Django app that tracks crypto deposits, withdrawals, and transaction history. It uses live exchange rates from CoinGecko to show what a crypto amount is worth in traditional currencies.
+
+`Python` `Django` `SQLite` `CoinGecko API`
+
+### 🍲 [Budget Brews & Bites](https://github.com/Noman050/BudgetBrews_n_Bites)
+
+I brought recipe discovery and expense tracking into one mobile app so people can explore different cuisines while keeping an eye on their weekly spending.
+
+`Flutter` `Dart`
+
+
+### 📱 More mobile & web projects
+
+#### 🎧 [Muzic](https://github.com/Noman050/Muzic)
+
+Browse your Android music library, play songs, shuffle the queue or repeat a favorite track.
+
+`Flutter` `Dart`
+
+#### 🎓 [Academy Management System](https://github.com/Noman050/Academy_App)
+
+Manage academy operations with a dedicated [companion app for managers](https://github.com/Noman050/Academy_App_Manager).
+
+`Flutter` `Dart`
+
+#### 📚 [Courses Web App](https://github.com/Noman050/Courses_information_App)
+
+Add courses to a central catalog, search for a course and edit its details.
+
+`Python` `Django`
+
+#### 📝 [Sticky Notes · To-Do List](https://github.com/Noman050/Stikey_Notes)
+
+Create to-do lists that stay available between visits through the browser’s local storage.
+
+`JavaScript` `HTML` `CSS`
+
+**[Explore all my repositories →](https://github.com/Noman050?tab=repositories)**
+
+<a id="stack"></a>
+
+## 💻 Tech stack
+
+### Languages & scripting
+
+![C](assets/badge-04.svg) ![C#](assets/badge-05.svg) ![C++](assets/badge-06.svg) ![Dart](assets/badge-07.svg) ![Java](assets/badge-08.svg) ![JavaScript](assets/badge-09.svg) ![Kotlin](assets/badge-10.svg) ![Python](assets/badge-11.svg) ![PowerShell](assets/badge-12.svg) ![Swift](assets/badge-13.svg)
+
+### Mobile, web & frameworks
+
+![Flutter](assets/badge-14.svg) ![Django](assets/badge-15.svg) ![Flask](assets/badge-16.svg) ![.NET](assets/badge-17.svg) ![HTML5](assets/badge-18.svg) ![CSS3](assets/badge-19.svg) ![Bootstrap](assets/badge-20.svg) ![Sass](assets/badge-21.svg)
+
+### Cloud, hosting & servers
+
+![Azure](assets/badge-22.svg) ![Cloudflare](assets/badge-23.svg) ![Firebase](assets/badge-24.svg) ![GitHub Pages](assets/badge-25.svg) ![Netlify](assets/badge-26.svg) ![Apache](assets/badge-27.svg) ![Nginx](assets/badge-28.svg)
+
+### Databases & storage
+
+![MongoDB](assets/badge-29.svg) ![MySQL](assets/badge-30.svg) ![SQLite](assets/badge-31.svg) ![Firebase](assets/badge-32.svg)
+
+### Machine learning & data
+
+![TensorFlow](assets/badge-33.svg) ![pandas](assets/badge-34.svg) ![PyTorch](assets/badge-35.svg)
+
+### DevOps, automation & version control
+
+![Docker](assets/badge-36.svg) ![Ansible](assets/badge-37.svg) ![Jenkins](assets/badge-38.svg) ![GitHub Actions](assets/badge-39.svg) ![GitLab CI](assets/badge-40.svg) ![Git](assets/badge-41.svg) ![GitHub](assets/badge-42.svg) ![GitLab](assets/badge-43.svg)
+
+### Hardware, testing & collaboration
+
+![Arduino](assets/badge-44.svg) ![Postman](assets/badge-45.svg) ![Jira](assets/badge-46.svg)
+
+### Design & media
+
+![Adobe](assets/badge-47.svg) ![Adobe Premiere Pro](assets/badge-48.svg) ![Adobe XD](assets/badge-49.svg) ![Canva](assets/badge-50.svg) ![Blender](assets/badge-51.svg)
+
+<a id="activity"></a>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img width="360" src="assets/stats.svg" alt="Public repository and contribution statistics">
+  <img width="360" src="assets/streak.svg" alt="Current and longest contribution streaks over the past year">
+</p>
+
+### 🔝 Top contributed repositories & languages
+
+<p align="center">
+  <img width="360" src="assets/repos.svg" alt="Top repositories by authored commits">
+  <img width="360" src="assets/langs.svg" alt="Most common primary languages">
+</p>
+
+¹ Commits count my work on default branches of my public, non-fork repositories. Languages are ranked by the number of those repositories using each as their primary language.
+
+### 🏆 GitHub trophies & random developer quote
+
+<p align="center">
+  <img width="360" src="assets/trophies.svg" alt="Personal milestones based on public GitHub data">
+  <img width="360" src="assets/quote.svg" alt="Random developer quote">
+</p>
+
+[Public activity](https://github.com/Noman050?tab=overview) · [How these cards refresh](refresh.py)
+
+<a id="connect"></a>
+
+## 🌐 Socials
+
+Working on Android security, Flutter apps or developer tools? I'd love to hear what you're building.
+
+[![LinkedIn](assets/badge-02.svg)](https://www.linkedin.com/in/n4noman/)
+[![Instagram](assets/badge-59.svg)](https://www.instagram.com/n4nomi_/)
+[![Facebook](assets/badge-60.svg)](https://www.facebook.com/im.nomi.rana/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Noman050&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img alt="GitHub profile views" src="https://komarev.com/ghpvc/?username=Noman050&amp;label=Profile%20views&amp;color=0e7490&amp;style=flat-square"><br>
+  <a href="https://github.com/Noman050/Noman050">View profile source</a> · <a href="https://nomisportfolio.space/">Visit my portfolio →</a>
+</p>
+
+<!-- Original profile created with GPRM (https://gprm.itsvg.in/) -->

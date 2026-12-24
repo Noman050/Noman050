@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="194" viewBox="0 0 360 194">
+    <title>Developer note</title><style>@media(prefers-reduced-motion:no-preference){.bar{animation:fill 1.4s ease-out both;transform-box:fill-box;transform-origin:left}@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}}</style>
+    <rect width="360" height="194" rx="15" fill="#101932"/>
+    <path d="M22 46H338" stroke="#334265"/>
+    <text x="21" y="31" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5ff4d1">Developer note</text>
+    <circle cx="312" cy="25" r="3" fill="#8cbaff"/><circle cx="324" cy="25" r="3" fill="#efa3ff"/><circle cx="336" cy="25" r="3" fill="#5ff4d1"/>
+    <text x="22" y="95" font-family="Arial, sans-serif" font-weight="500" font-size="17" fill="#f4f6ff">“A useful log tells the next developer</text><text x="22" y="122" font-family="Arial, sans-serif" font-weight="500" font-size="17" fill="#f4f6ff">where to start looking.”</text><text x="22" y="169" font-family="Arial, sans-serif" font-weight="500" font-size="13" fill="#8cbaff">Random pick at refresh</text></svg>
