@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nomisportfolio.space/"><img width="79" alt="Portfolio" src="assets/badge-01.svg"></a>
+  <a href="https://nomisworld.online/"><img width="79" alt="Portfolio" src="assets/badge-01.svg"></a>
   <a href="https://www.linkedin.com/in/n4noman/"><img width="72" alt="LinkedIn" src="assets/badge-02.svg"></a>
   <a href="https://github.com/Noman050/myCertifications"><img width="109" alt="Certifications" src="assets/badge-03.svg"></a>
 </p>
