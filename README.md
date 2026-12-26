@@ -164,7 +164,7 @@ Working on Android security, Flutter apps or developer tools? I'd love to hear w
 
 <p align="center">
   <img alt="GitHub profile views" src="https://komarev.com/ghpvc/?username=Noman050&amp;label=Profile%20views&amp;color=0e7490&amp;style=flat-square"><br>
-  <a href="https://github.com/Noman050/Noman050">View profile source</a> · <a href="https://nomisportfolio.space/">Visit my portfolio →</a>
+  <a href="https://nomisportfolio.space/">Visit my portfolio →</a>
 </p>
 
 <!-- Original profile created with GPRM (https://gprm.itsvg.in/) -->
